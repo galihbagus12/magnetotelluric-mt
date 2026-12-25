@@ -1,0 +1,296 @@
+>HEAD
+	ACQBY=U.S. Geological Survey and SCRIPPS
+	ACQDATE=2019-05-23T19:29:58+00:00
+	COORDINATE_SYSTEM=geographic
+	COUNTRY=USA
+	DATAID=mvx003
+	DECLINATION.COMMENTS=from https://ngdc.noaa.gov/geomag/calculators/magcalc.shtml#declination 
+	DECLINATION.EPOCH=2019
+	DECLINATION.MODEL=WMM
+	DECLINATION.VALUE=12.41
+	ELEV=594.379
+	EMPTY=1e+32
+	ENDDATE=2019-05-30T16:59:42+00:00
+	FILEBY=Jared Peacock
+	FILEDATE=2022-07-27
+	LAT=33:53:45.60
+	LOC=Southern San Andreas Fault Zone, California
+	LON=-116:13:51.60
+	PROGDATE=2021-12-01
+	PROGNAME=mt_metadata
+	PROGVERS=0.1.9
+	PROJECT=Southern San Andreas Fault Zone
+	STDVERS=SEG 1.0
+	SURVEY=SSAF2019
+	UNITS=millivolts_per_kilometer_per_nanotesla
+
+>INFO
+	original_file.date=1980-01-01
+    survey.summary = A MT profile across Southern San Andreas Fault System near Thousand Palms Oasis funded by the Southern California Earthquake Centerled by Pieter Share MacParland then at the Institute of Geoscience and Planetary Physics at the University of California San Diego (Scripps), now at Oregon State University
+    measurement_coordinate_system = geomagnetic
+    transfer_function.coordinate_system = geopgraphic
+    transfer_function.id = mvx003
+    transfer_function.remote_references = []
+    transfer_function.runs_processed = ['mvx003a']
+    transfer_function.sign_convention = +
+    transfer_function.software.author = Gary Egbert
+    transfer_function.software.name = EMTF
+    transfer_function.software.version = 1
+    transfer_function.units = millivolts_per_kilometer_per_nanotesla
+    provenance.comments = Time series archived on Science Base https://doi.org/10.5066/P990U7GE
+    provenance.creator.author = Pieter Share MacParland
+    provenance.creator.email = pieter.share@oregonstate.edu
+    provenance.creator.name = Pieter Share MacParland
+    provenance.creator.organization = Oregon State University
+    provenance.software.author = Jared Peacock
+    provenance.software.name = mt_metadata
+    provenance.software.version = 0.1.8
+    provenance.submitter.author = Jared Peacock
+    provenance.submitter.email = jpeacock@usgs.gov
+    provenance.submitter.name = Jared Peacock
+    provenance.submitter.organization = U.S. Geological Survey
+    mvx003a.channels_recorded_auxiliary = []
+    mvx003a.channels_recorded_electric = ['ex', 'ey']
+    mvx003a.channels_recorded_magnetic = ['hx', 'hy', 'hz']
+    mvx003a.data_logger.id = ZEN024
+    mvx003a.data_logger.timing_system.drift = 0.0
+    mvx003a.data_logger.timing_system.type = GPS
+    mvx003a.data_logger.timing_system.uncertainty = 0.0
+    mvx003a.data_type = BBMT
+    mvx003a.id = mvx003a
+    mvx003a.sample_rate = 0.002
+    mvx003a.hx.channel_id = 6
+    mvx003a.hx.channel_number = 6
+    mvx003a.hx.component = hx
+    mvx003a.hx.measurement_azimuth = 0.0
+    mvx003a.hx.measurement_tilt = 0.0
+    mvx003a.hx.sensor.id = 2254
+    mvx003a.hx.sensor.manufacturer = Zonge International
+    mvx003a.hx.sensor.model = ANT4
+    mvx003a.hx.sensor.type = magnetic induction coil
+    mvx003a.hx.translated_azimuth = -12.41
+    mvx003a.hx.type = magnetic
+    mvx003a.hx.units = nanotesla
+    mvx003a.hy.channel_id = 7
+    mvx003a.hy.channel_number = 7
+    mvx003a.hy.component = hy
+    mvx003a.hy.measurement_azimuth = 90.0
+    mvx003a.hy.measurement_tilt = 0.0
+    mvx003a.hy.sensor.id = 2264
+    mvx003a.hy.sensor.manufacturer = Zonge International
+    mvx003a.hy.sensor.model = ANT4
+    mvx003a.hy.sensor.type = magnetic induction coil
+    mvx003a.hy.translated_azimuth = 77.59
+    mvx003a.hy.type = magnetic
+    mvx003a.hy.units = nanotesla
+    mvx003a.hz.channel_id = 8
+    mvx003a.hz.channel_number = 8
+    mvx003a.hz.component = hz
+    mvx003a.hz.measurement_azimuth = 0.0
+    mvx003a.hz.measurement_tilt = 90.0
+    mvx003a.hz.sensor.id = 2274
+    mvx003a.hz.sensor.manufacturer = Zonge International
+    mvx003a.hz.sensor.model = ANT4
+    mvx003a.hz.sensor.type = magnetic induction coil
+    mvx003a.hz.translated_azimuth = 0.0
+    mvx003a.hz.translated_tilt = 90.0
+    mvx003a.hz.type = magnetic
+    mvx003a.hz.units = nanotesla
+    mvx003a.ex.channel_id = 4.0
+    mvx003a.ex.channel_number = 4
+    mvx003a.ex.component = ex
+    mvx003a.ex.contact_resistance.end = 0.0
+    mvx003a.ex.contact_resistance.start = 0.0
+    mvx003a.ex.dipole_length = 50.0
+    mvx003a.ex.measurement_azimuth = 0.0
+    mvx003a.ex.measurement_tilt = 0.0
+    mvx003a.ex.negative.manufacturer = Borin
+    mvx003a.ex.negative.model = Stelth 1
+    mvx003a.ex.negative.name = Ag-AgCl
+    mvx003a.ex.negative.type = electric
+    mvx003a.ex.positive.manufacturer = Borin
+    mvx003a.ex.positive.model = Stelth 1
+    mvx003a.ex.positive.name = Ag-AgCl
+    mvx003a.ex.positive.type = electric
+    mvx003a.ex.translated_azimuth = -12.41
+    mvx003a.ex.type = electric
+    mvx003a.ex.units = millivolts
+    mvx003a.ey.channel_id = 5.0
+    mvx003a.ey.channel_number = 5
+    mvx003a.ey.component = ey
+    mvx003a.ey.contact_resistance.end = 0.0
+    mvx003a.ey.contact_resistance.start = 0.0
+    mvx003a.ey.dipole_length = 50.0
+    mvx003a.ey.measurement_azimuth = 90.0
+    mvx003a.ey.measurement_tilt = 0.0
+    mvx003a.ey.negative.manufacturer = Borin
+    mvx003a.ey.negative.model = Stelth 1
+    mvx003a.ey.negative.name = Ag-AgCl
+    mvx003a.ey.negative.type = electric
+    mvx003a.ey.positive.manufacturer = Borin
+    mvx003a.ey.positive.model = Stelth 1
+    mvx003a.ey.positive.name = Ag-AgCl
+    mvx003a.ey.positive.type = electric
+    mvx003a.ey.translated_azimuth = 77.59
+    mvx003a.ey.type = electric
+    mvx003a.ey.units = millivolts
+
+>=DEFINEMEAS
+    MAXCHAN=5
+    MAXRUN=999
+    MAXMEAS=999
+    REFLAT=33:53:45.60
+    REFLON=-116:13:51.60
+    REFELEV=594.379
+    REFTYPE=cartesian
+    UNITS=m
+
+>EMEAS ID=4.0 CHTYPE=ex X=0.00 Y=0.00 Z=0.00 X2=48.83 Y2=-10.75 Z2=0.00 ACQCHAN=4
+>EMEAS ID=5.0 CHTYPE=ey X=0.00 Y=0.00 Z=0.00 X2=10.75 Y2=48.83 Z2=0.00 ACQCHAN=5
+>HMEAS ID=6.0 CHTYPE=hx X=0.00 Y=0.00 Z=0.00 AZM=-12.41 DIP=0.00 ACQCHAN=6
+>HMEAS ID=7.0 CHTYPE=hy X=0.00 Y=0.00 Z=0.00 AZM=77.59 DIP=0.00 ACQCHAN=7
+>HMEAS ID=8.0 CHTYPE=hz X=0.00 Y=0.00 Z=0.00 AZM=0.00 DIP=0.00 ACQCHAN=8
+
+>=MTSECT
+    NFREQ=28
+    SECTID=mvx003
+    NCHAN=5
+    MAXBLKS=999
+    EX=4.0
+    EY=5.0
+    HX=6.0
+    HY=7.0
+    HZ=8.0
+
+>!****FREQUENCIES****!
+>FREQ // 28
+   1.259446e+02   7.598784e+01   4.899559e+01   3.099814e+01   1.799856e+01   1.200048e+01
+   7.750136e+00   5.000000e+00   3.000030e+00   1.937496e+00   1.250000e+00   7.500019e-01
+   4.843741e-01   3.125000e-01   1.875001e-01   1.210938e-01   7.812500e-02   4.687501e-02
+   3.027344e-02   1.953125e-02   1.171875e-02   7.568360e-03   4.882812e-03   2.929687e-03
+   1.891974e-03   1.220629e-03   7.323772e-04   3.661886e-04
+>!****IMPEDANCE ROTATION ANGLES****!
+>ZROT // 28
+   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00
+   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00
+   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00
+   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00
+   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00
+>!****IMPEDANCES****!
+>ZXXR ROT=ZROT // 28
+  -1.152000e+00   4.966000e+00   3.344000e-01  -7.324000e-01  -2.941000e+00  -6.048000e+00
+  -5.616000e+00  -7.971000e+00  -9.652000e+00  -1.053000e+01  -1.039000e+01  -8.890000e+00
+  -6.933000e+00  -4.401000e+00  -2.405000e+00  -1.075000e+00  -3.689000e-01  -8.424000e-02
+  -1.253000e-01  -2.210000e-01  -2.404000e-01  -1.912000e-01  -1.190000e-01  -1.777000e-02
+  -9.956000e-03   1.392000e-01   1.550000e-01   2.893000e-01
+>ZXXI ROT=ZROT // 28
+  -2.835000e+00  -1.162000e+00   1.688000e+00   3.107000e+00   4.305000e+00   3.737000e+00
+   4.158000e+00   4.216000e+00   2.994000e+00   9.598000e-01  -1.459000e+00  -3.616000e+00
+  -4.671000e+00  -4.697000e+00  -3.760000e+00  -2.769000e+00  -1.989000e+00  -1.062000e+00
+  -5.926000e-01  -3.571000e-01  -2.921000e-01  -2.819000e-01  -2.772000e-01  -2.102000e-01
+  -1.712000e-01  -1.198000e-01  -5.042000e-02   5.045000e-02
+>ZXX.VAR ROT=ZROT // 28
+   1.749060e-04   1.218237e-04   1.121342e-04   1.305451e-04   2.707979e-04   3.040867e-02
+   4.789176e-05   2.961900e-04   2.150277e-04   4.399369e-04   5.004433e-04   5.780815e-04
+   1.433618e-03   8.322650e-04   1.395757e-03   2.061366e-03   8.256106e-04   2.284328e-04
+   1.538776e-04   1.069123e-04   1.222023e-04   9.084460e-05   2.080534e-04   3.994536e-04
+   3.241744e-04   1.080583e-03   2.192367e-03   2.698990e-02
+>ZXYR ROT=ZROT // 28
+   1.649000e+02   1.317000e+02   1.151000e+02   1.008000e+02   9.015000e+01   9.817000e+01
+   7.643000e+01   7.093000e+01   6.124000e+01   5.210000e+01   4.168000e+01   3.114000e+01
+   2.395000e+01   1.734000e+01   1.281000e+01   9.871000e+00   7.770000e+00   6.122000e+00
+   5.056000e+00   4.279000e+00   3.509000e+00   2.932000e+00   2.467000e+00   2.021000e+00
+   1.824000e+00   1.614000e+00   1.307000e+00   2.736000e+00
+>ZXYI ROT=ZROT // 28
+   1.743000e+02   1.341000e+02   1.031000e+02   8.123000e+01   6.139000e+01   5.317000e+01
+   3.975000e+01   3.587000e+01   3.404000e+01   3.326000e+01   3.167000e+01   2.788000e+01
+   2.448000e+01   1.977000e+01   1.520000e+01   1.146000e+01   8.387000e+00   5.973000e+00
+   4.710000e+00   3.741000e+00   2.913000e+00   2.379000e+00   1.964000e+00   1.576000e+00
+   1.493000e+00   1.395000e+00   1.069000e+00   8.832000e-02
+>ZXY.VAR ROT=ZROT // 28
+   6.091323e-04   1.845371e-04   3.266744e-04   3.198091e-04   4.699156e-04   7.342720e-02
+   1.073789e-04   9.329986e-04   5.924307e-04   1.043015e-03   9.986856e-04   1.080283e-03
+   2.829680e-03   1.895565e-03   2.472624e-03   4.711775e-03   1.971249e-03   2.452240e-04
+   1.029863e-04   9.586368e-05   7.916838e-05   1.044713e-04   1.930257e-04   2.231852e-04
+   4.820354e-04   3.066000e-03   2.969476e-03   5.360334e-02
+>ZYXR ROT=ZROT // 28
+  -1.797000e+02  -1.517000e+02  -1.311000e+02  -1.161000e+02  -1.038000e+02  -1.024000e+02
+  -9.221000e+01  -8.605000e+01  -7.298000e+01  -5.764000e+01  -4.111000e+01  -2.516000e+01
+  -1.691000e+01  -1.079000e+01  -6.910000e+00  -4.248000e+00  -2.758000e+00  -1.660000e+00
+  -1.188000e+00  -9.373000e-01  -7.314000e-01  -6.456000e-01  -5.438000e-01  -4.876000e-01
+  -4.773000e-01  -4.543000e-01  -3.937000e-01  -5.021000e-01
+>ZYXI ROT=ZROT // 28
+  -1.696000e+02  -1.260000e+02  -1.019000e+02  -8.147000e+01  -6.117000e+01  -4.715000e+01
+  -4.177000e+01  -4.199000e+01  -4.529000e+01  -4.658000e+01  -4.370000e+01  -3.515000e+01
+  -2.870000e+01  -2.167000e+01  -1.579000e+01  -1.079000e+01  -7.492000e+00  -4.735000e+00
+  -3.322000e+00  -2.269000e+00  -1.450000e+00  -1.023000e+00  -7.324000e-01  -5.227000e-01
+  -4.007000e-01  -3.331000e-01  -3.006000e-01   4.842000e-02
+>ZYX.VAR ROT=ZROT // 28
+   1.894598e-04   2.778247e-04   1.104666e-04   8.225010e-05   3.082840e-04   1.632680e-03
+   7.828612e-05   1.672920e-04   3.757919e-04   6.136722e-04   6.897648e-04   8.502960e-04
+   1.223083e-03   9.453851e-04   1.494194e-03   2.136845e-03   8.515173e-04   2.127375e-04
+   1.363064e-04   7.520548e-05   6.821760e-05   8.602440e-05   1.111282e-04   1.328691e-04
+   9.609175e-04   1.637749e-03   2.270665e-03   1.568417e-02
+>ZYYR ROT=ZROT // 28
+   2.939000e+00  -2.040000e+00   4.754000e+00   7.869000e+00   9.619000e+00   1.669000e+01
+   9.210000e+00   1.137000e+01   1.397000e+01   1.576000e+01   1.613000e+01   1.398000e+01
+   1.120000e+01   8.354000e+00   5.820000e+00   4.619000e+00   3.833000e+00   2.870000e+00
+   2.302000e+00   1.892000e+00   1.535000e+00   1.298000e+00   1.070000e+00   9.086000e-01
+   8.348000e-01   8.770000e-01   6.281000e-01   1.423000e+00
+>ZYYI ROT=ZROT // 28
+   3.535000e+00  -1.301000e+01  -3.912000e+00  -4.389000e+00  -2.599000e+00  -1.898000e-01
+  -2.527000e+00  -2.975000e+00  -2.916000e+00  -1.454000e+00   1.908000e+00   5.427000e+00
+   6.475000e+00   6.115000e+00   5.335000e+00   4.640000e+00   3.536000e+00   2.617000e+00
+   2.088000e+00   1.655000e+00   1.269000e+00   1.019000e+00   8.215000e-01   6.449000e-01
+   6.795000e-01   5.687000e-01   4.279000e-01  -2.786000e-01
+>ZYY.VAR ROT=ZROT // 28
+   6.598179e-04   4.208454e-04   3.218163e-04   2.014961e-04   5.349652e-04   3.942400e-03
+   1.755266e-04   5.269698e-04   1.035358e-03   1.454911e-03   1.376496e-03   1.588980e-03
+   2.414125e-03   2.153207e-03   2.647008e-03   4.884300e-03   2.033105e-03   2.283750e-04
+   9.122637e-05   6.743352e-05   4.419456e-05   9.892806e-05   1.031014e-04   7.423745e-05
+   1.428849e-03   4.646880e-03   3.075528e-03   3.114958e-02
+>!****TIPPER ROTATION ANGLES****!
+>TROT // 28
+   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00
+   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00
+   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00
+   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00
+   0.000000e+00   0.000000e+00   0.000000e+00   0.000000e+00
+>!****TIPPER****!
+>TXR.EXP ROT=TROT // 28
+   1.244000e-02  -2.151000e-02  -3.337000e-02  -5.278000e-02  -7.015000e-02  -1.152000e-01
+  -2.217000e-02   2.647000e-02   9.761000e-02   1.651000e-01   2.366000e-01   3.162000e-01
+   3.534000e-01   3.750000e-01   3.554000e-01   2.565000e-01   2.097000e-01   1.590000e-01
+   8.687000e-02   1.955000e-02  -1.621000e-02  -5.161000e-02  -5.910000e-02  -9.160000e-02
+  -1.981000e-01  -8.594000e-02  -2.009000e-01  -2.414000e-03
+>TXI.EXP ROT=TROT // 28
+   6.065000e-02   9.514000e-02   4.021000e-02   1.984000e-02  -1.635000e-02  -3.823000e-02
+  -1.163000e-01  -1.477000e-01  -1.696000e-01  -1.731000e-01  -1.618000e-01  -1.235000e-01
+  -7.866000e-02  -1.438000e-02   7.052000e-02   7.484000e-02   1.693000e-01   1.667000e-01
+   1.649000e-01   1.566000e-01   9.625000e-02   7.087000e-02   7.486000e-02  -3.803000e-02
+   2.209000e-01   1.892000e-01   2.817000e-01  -4.485000e-01
+>TXVAR.EXP ROT=TROT // 28
+   3.099621e-09   5.648232e-09   2.871410e-09   1.089981e-08   2.439524e-08   1.311392e-07
+   2.893165e-08   9.919800e-08   9.319922e-07   5.031850e-06   2.938776e-06   5.770037e-06
+   2.474200e-05   5.469170e-05   3.371325e-04   1.445814e-03   8.808278e-04   2.431826e-04
+   1.258156e-04   5.648927e-05   8.317155e-05   9.882180e-05   4.479066e-04   1.583790e-03
+   8.994992e-03   9.195313e-03   2.834931e-02   3.570263e-02
+>TYR.EXP ROT=TROT // 28
+  -6.554000e-02  -6.230000e-02  -5.465000e-02  -5.262000e-02  -3.293000e-02   6.294000e-02
+   3.620000e-02   8.884000e-02   1.405000e-01   1.726000e-01   2.088000e-01   2.392000e-01
+   2.432000e-01   2.282000e-01   1.644000e-01   1.394000e-01   1.164000e-01   9.926000e-02
+   7.822000e-02   1.071000e-01   1.042000e-01   1.096000e-01   7.552000e-02   1.278000e-01
+   1.216000e-01   4.172000e-01  -2.509000e-01   4.553000e-01
+>TYI.EXP ROT=TROT // 28
+  -3.466000e-02  -7.485000e-02  -3.969000e-02  -5.512000e-02  -8.299000e-02  -1.060000e-01
+  -1.163000e-01  -1.101000e-01  -1.025000e-01  -9.015000e-02  -6.016000e-02  -2.149000e-03
+   3.563000e-02   5.603000e-02   7.631000e-02   8.111000e-02   1.542000e-01   3.071000e-02
+   1.835000e-02  -7.185000e-03   6.971000e-03   1.096000e-02  -1.726000e-02  -6.722000e-02
+   1.741000e-01   3.406000e-01   3.727000e-01  -4.327000e-01
+>TYVAR.EXP ROT=TROT // 28
+   1.079483e-08   8.555873e-09   8.365124e-09   2.670233e-08   4.233306e-08   3.166592e-07
+   6.486813e-08   3.124737e-07   2.567766e-06   1.192965e-05   5.864628e-06   1.078268e-05
+   4.883585e-05   1.245657e-04   5.972400e-04   3.304775e-03   2.103087e-03   2.610580e-04
+   8.420514e-05   5.065150e-05   5.388243e-05   1.136451e-04   4.155543e-04   8.849050e-04
+   1.337522e-02   2.609040e-02   3.839805e-02   7.090727e-02
+>END
